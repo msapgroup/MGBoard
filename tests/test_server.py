@@ -62,4 +62,27 @@ class SceneTests(unittest.TestCase):
         restored=server.restore(old["revision"],new["revision"])
         self.assertEqual(restored["scenes"],[])
         self.assertFalse(server.history()[0]["scenes"][0]["enabled"])
+    def test_media_browse_and_traversal(self):
+        old=server.MEDIA
+        try:
+            server.MEDIA=Path(self.temp.name)/"media"
+            server.MEDIA.mkdir()
+            (server.MEDIA/"photo.jpg").write_bytes(b"image")
+            (server.MEDIA/"secret.txt").write_text("secret")
+            self.assertEqual([x["name"] for x in server.browse()],["photo.jpg"])
+            with self.assertRaises(ValueError):server.media_path("../test.sqlite3")
+            with self.assertRaises(ValueError):server.media_path("secret.txt")
+        finally:server.MEDIA=old
+    def test_byte_ranges(self):
+        self.assertEqual(server.byte_range("bytes=2-4",10),(2,4))
+        self.assertEqual(server.byte_range("bytes=-3",10),(7,9))
+        with self.assertRaises(ValueError):server.byte_range("bytes=10-",10)
+    def test_media_binding(self):
+        template=next(t for t in server.templates() if t["id"]=="cinema")
+        self.scene["template"]=template["id"]
+        bid=template["blocks"][0]["id"]
+        self.scene["media"]={bid:["videos/demo.mp4"]}
+        server.validate([self.scene])
+        self.scene["media"]={bid:["../demo.mp4"]}
+        with self.assertRaises(ValueError):server.validate([self.scene])
 if __name__=="__main__": unittest.main()
