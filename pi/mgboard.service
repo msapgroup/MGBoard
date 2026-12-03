@@ -1,0 +1,19 @@
+[Unit]
+Description=MGBoard local preview server
+After=local-fs.target
+[Service]
+User=mgboard
+Group=mgboard
+WorkingDirectory=/opt/mgboard
+Environment=MGBOARD_DB=/var/lib/mgboard/mgboard.sqlite3
+Environment=MGBOARD_MEDIA=/var/lib/mgboard/media
+ExecStart=/usr/bin/python3 /opt/mgboard/mgboard/server.py
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/mgboard
+[Install]
+WantedBy=multi-user.target

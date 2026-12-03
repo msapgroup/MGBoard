@@ -1,0 +1,20 @@
+[Unit]
+Description=MGBoard HDMI preview
+After=mgboard.service systemd-user-sessions.service
+Requires=mgboard.service
+Conflicts=getty@tty1.service
+[Service]
+User=mgboard
+PAMName=login
+TTYPath=/dev/tty1
+StandardInput=tty
+TTYReset=yes
+TTYVHangup=yes
+TTYVTDisallocate=yes
+Environment=XDG_SESSION_TYPE=wayland
+Environment=HOME=/var/lib/mgboard
+ExecStart=/usr/local/bin/mgboard-kiosk
+Restart=always
+RestartSec=5
+[Install]
+WantedBy=multi-user.target

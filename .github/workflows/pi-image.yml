@@ -1,0 +1,65 @@
+name: ARM64 SD card preview image
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'pi/**'
+      - '.github/workflows/pi-image.yml'
+permissions:
+  contents: read
+jobs:
+  image:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate installer
+        run: bash -n pi/install-preview.sh pi/kiosk.sh
+      - name: Fetch official Raspberry Pi image builder
+        run: |
+          git clone --depth 1 --branch bookworm-arm64 https://github.com/RPi-Distro/pi-gen.git /tmp/pi-gen
+          git -C /tmp/pi-gen rev-parse HEAD
+      - name: Add MGBoard to Lite stage
+        run: |
+          set -eux
+          cd /tmp/pi-gen
+          mkdir -p stage2/99-mgboard/files
+          cp -r "$GITHUB_WORKSPACE"/{mgboard,web,templates,pi} stage2/99-mgboard/files/
+          cat > stage2/99-mgboard/00-run.sh <<'EOF'
+          #!/bin/bash -e
+          install -d "${ROOTFS_DIR}/tmp/mgboard-build"
+          cp -r files/. "${ROOTFS_DIR}/tmp/mgboard-build/"
+          on_chroot <<'CHROOT'
+          bash /tmp/mgboard-build/pi/install-preview.sh
+          rm -rf /tmp/mgboard-build
+          CHROOT
+          EOF
+          chmod +x stage2/99-mgboard/00-run.sh
+          cat > config <<'EOF'
+          IMG_NAME='MGBoard-OS-arm64-preview'
+          RELEASE='bookworm'
+          DEPLOY_COMPRESSION='xz'
+          ENABLE_SSH=0
+          STAGE_LIST='stage0 stage1 stage2'
+          TARGET_HOSTNAME='mgboard'
+          EOF
+      - name: Build bootable disk image
+        run: |
+          cd /tmp/pi-gen
+          sudo ./build-docker.sh
+      - name: Prepare checksum
+        run: |
+          set -eux
+          mkdir -p dist
+          mapfile -t images < <(find /tmp/pi-gen/deploy -name '*.img.xz' -type f)
+          test "${#images[@]}" -eq 1
+          cp "${images[0]}" dist/MGBoard-OS-arm64-preview.img.xz
+          cd dist
+          xz -t MGBoard-OS-arm64-preview.img.xz
+          sha256sum MGBoard-OS-arm64-preview.img.xz > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: MGBoard-ARM64-SD-preview
+          path: dist/
+          if-no-files-found: error
+          compression-level: 0
