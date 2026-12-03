@@ -2589,6 +2589,1302 @@
           }
         }
       ]
+    },
+    {
+      "id": "vet-clinic",
+      "name": "Veterinary Clinic",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#102631"
+      },
+      "accentColor": "#85d9c1",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "vet-clinic-1",
+          "type": "Text",
+          "x": 3,
+          "y": 3,
+          "width": 68,
+          "height": 12,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#85d9c1",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Veterinary Clinic",
+            "subtitle": "Welcome — please check in at reception"
+          }
+        },
+        {
+          "id": "vet-clinic-2",
+          "type": "Clock",
+          "x": 74,
+          "y": 3,
+          "width": 23,
+          "height": 12,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#85d9c1",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "vet-clinic-3",
+          "type": "Queue Next",
+          "x": 3,
+          "y": 18,
+          "width": 59,
+          "height": 25,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 48,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#85d9c1",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Pet",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "vet-clinic-4",
+          "type": "Queue Waiting",
+          "x": 3,
+          "y": 46,
+          "width": 59,
+          "height": 41,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#85d9c1",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Pet",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "vet-clinic-5",
+          "type": "Room Status",
+          "x": 65,
+          "y": 18,
+          "width": 32,
+          "height": 69,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#85d9c1",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Pet",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "vet-clinic-6",
+          "type": "Text",
+          "x": 3,
+          "y": 90,
+          "width": 94,
+          "height": 7,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#85d9c1",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Thank you for your patience. Please watch for your queue number."
+          }
+        }
+      ]
+    },
+    {
+      "id": "vet-clinic-portrait",
+      "name": "Veterinary Clinic — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#102631"
+      },
+      "accentColor": "#85d9c1",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "vet-clinic-1",
+          "type": "Text",
+          "x": 3,
+          "y": 2,
+          "width": 70,
+          "height": 9,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#85d9c1",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Veterinary Clinic",
+            "subtitle": "Welcome — please check in at reception"
+          }
+        },
+        {
+          "id": "vet-clinic-2",
+          "type": "Clock",
+          "x": 75,
+          "y": 2,
+          "width": 22,
+          "height": 9,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#85d9c1",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "vet-clinic-3",
+          "type": "Queue Next",
+          "x": 3,
+          "y": 13,
+          "width": 94,
+          "height": 20,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 48,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#85d9c1",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Pet",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "vet-clinic-4",
+          "type": "Queue Waiting",
+          "x": 3,
+          "y": 35,
+          "width": 94,
+          "height": 32,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#85d9c1",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Pet",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "vet-clinic-5",
+          "type": "Room Status",
+          "x": 3,
+          "y": 69,
+          "width": 94,
+          "height": 20,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#85d9c1",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Pet",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "vet-clinic-6",
+          "type": "Text",
+          "x": 3,
+          "y": 91,
+          "width": 94,
+          "height": 7,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#85d9c1",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Thank you for your patience. Please watch for your queue number."
+          }
+        }
+      ]
+    },
+    {
+      "id": "medical-clinic",
+      "name": "Medical Clinic",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#102631"
+      },
+      "accentColor": "#80c6ef",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "medical-clinic-1",
+          "type": "Text",
+          "x": 3,
+          "y": 3,
+          "width": 68,
+          "height": 12,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Medical Clinic",
+            "subtitle": "Welcome — please check in at reception"
+          }
+        },
+        {
+          "id": "medical-clinic-2",
+          "type": "Clock",
+          "x": 74,
+          "y": 3,
+          "width": 23,
+          "height": 12,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "medical-clinic-3",
+          "type": "Queue Next",
+          "x": 3,
+          "y": 18,
+          "width": 59,
+          "height": 25,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 48,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Patient",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "medical-clinic-4",
+          "type": "Queue Waiting",
+          "x": 3,
+          "y": 46,
+          "width": 59,
+          "height": 41,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Patient",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "medical-clinic-5",
+          "type": "Room Status",
+          "x": 65,
+          "y": 18,
+          "width": 32,
+          "height": 69,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Patient",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "medical-clinic-6",
+          "type": "Text",
+          "x": 3,
+          "y": 90,
+          "width": 94,
+          "height": 7,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Thank you for your patience. Please watch for your queue number."
+          }
+        }
+      ]
+    },
+    {
+      "id": "medical-clinic-portrait",
+      "name": "Medical Clinic — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#102631"
+      },
+      "accentColor": "#80c6ef",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "medical-clinic-1",
+          "type": "Text",
+          "x": 3,
+          "y": 2,
+          "width": 70,
+          "height": 9,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Medical Clinic",
+            "subtitle": "Welcome — please check in at reception"
+          }
+        },
+        {
+          "id": "medical-clinic-2",
+          "type": "Clock",
+          "x": 75,
+          "y": 2,
+          "width": 22,
+          "height": 9,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "medical-clinic-3",
+          "type": "Queue Next",
+          "x": 3,
+          "y": 13,
+          "width": 94,
+          "height": 20,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 48,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Patient",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "medical-clinic-4",
+          "type": "Queue Waiting",
+          "x": 3,
+          "y": 35,
+          "width": 94,
+          "height": 32,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Patient",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "medical-clinic-5",
+          "type": "Room Status",
+          "x": 3,
+          "y": 69,
+          "width": 94,
+          "height": 20,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Patient",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "medical-clinic-6",
+          "type": "Text",
+          "x": 3,
+          "y": 91,
+          "width": 94,
+          "height": 7,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Thank you for your patience. Please watch for your queue number."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dental-clinic",
+      "name": "Dental Clinic",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#102631"
+      },
+      "accentColor": "#a5d4ed",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "dental-clinic-1",
+          "type": "Text",
+          "x": 3,
+          "y": 3,
+          "width": 68,
+          "height": 12,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#a5d4ed",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Dental Clinic",
+            "subtitle": "Welcome — please check in at reception"
+          }
+        },
+        {
+          "id": "dental-clinic-2",
+          "type": "Clock",
+          "x": 74,
+          "y": 3,
+          "width": 23,
+          "height": 12,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#a5d4ed",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "dental-clinic-3",
+          "type": "Queue Next",
+          "x": 3,
+          "y": 18,
+          "width": 59,
+          "height": 25,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 48,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#a5d4ed",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Patient",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "dental-clinic-4",
+          "type": "Queue Waiting",
+          "x": 3,
+          "y": 46,
+          "width": 59,
+          "height": 41,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#a5d4ed",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Patient",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "dental-clinic-5",
+          "type": "Room Status",
+          "x": 65,
+          "y": 18,
+          "width": 32,
+          "height": 69,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#a5d4ed",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Patient",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "dental-clinic-6",
+          "type": "Text",
+          "x": 3,
+          "y": 90,
+          "width": 94,
+          "height": 7,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#a5d4ed",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Thank you for your patience. Please watch for your queue number."
+          }
+        }
+      ]
+    },
+    {
+      "id": "dental-clinic-portrait",
+      "name": "Dental Clinic — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#102631"
+      },
+      "accentColor": "#a5d4ed",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "dental-clinic-1",
+          "type": "Text",
+          "x": 3,
+          "y": 2,
+          "width": 70,
+          "height": 9,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#a5d4ed",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Dental Clinic",
+            "subtitle": "Welcome — please check in at reception"
+          }
+        },
+        {
+          "id": "dental-clinic-2",
+          "type": "Clock",
+          "x": 75,
+          "y": 2,
+          "width": 22,
+          "height": 9,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#a5d4ed",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "dental-clinic-3",
+          "type": "Queue Next",
+          "x": 3,
+          "y": 13,
+          "width": 94,
+          "height": 20,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 48,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#a5d4ed",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Patient",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "dental-clinic-4",
+          "type": "Queue Waiting",
+          "x": 3,
+          "y": 35,
+          "width": 94,
+          "height": 32,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#a5d4ed",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Patient",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "dental-clinic-5",
+          "type": "Room Status",
+          "x": 3,
+          "y": 69,
+          "width": 94,
+          "height": 20,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#a5d4ed",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Patient",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true
+          }
+        },
+        {
+          "id": "dental-clinic-6",
+          "type": "Text",
+          "x": 3,
+          "y": 91,
+          "width": 94,
+          "height": 7,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#a5d4ed",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Thank you for your patience. Please watch for your queue number."
+          }
+        }
+      ]
     }
   ]
 }
