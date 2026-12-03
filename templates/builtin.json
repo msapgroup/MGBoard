@@ -3885,6 +3885,2226 @@
           }
         }
       ]
+    },
+    {
+      "id": "service-queue",
+      "name": "General Service Queue",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#102631"
+      },
+      "accentColor": "#80c6ef",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "service-queue-1",
+          "type": "Text",
+          "x": 3,
+          "y": 3,
+          "width": 68,
+          "height": 12,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "General Service Queue",
+            "subtitle": "Welcome — please check in"
+          }
+        },
+        {
+          "id": "service-queue-2",
+          "type": "Clock",
+          "x": 74,
+          "y": 3,
+          "width": 23,
+          "height": 12,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "service-queue-3",
+          "type": "Queue Next",
+          "x": 3,
+          "y": 18,
+          "width": 59,
+          "height": 25,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 48,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Service desk",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "service-queue-4",
+          "type": "Queue Waiting",
+          "x": 3,
+          "y": 46,
+          "width": 59,
+          "height": 41,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Service desk",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "service-queue-5",
+          "type": "Room Status",
+          "x": 65,
+          "y": 18,
+          "width": 32,
+          "height": 69,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Service desk",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "service-queue-6",
+          "type": "Text",
+          "x": 3,
+          "y": 90,
+          "width": 94,
+          "height": 7,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Thank you for your patience. Please watch for your ticket number."
+          }
+        }
+      ]
+    },
+    {
+      "id": "service-queue-portrait",
+      "name": "General Service Queue — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#102631"
+      },
+      "accentColor": "#80c6ef",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "service-queue-1",
+          "type": "Text",
+          "x": 3,
+          "y": 2,
+          "width": 70,
+          "height": 9,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "General Service Queue",
+            "subtitle": "Welcome — please check in"
+          }
+        },
+        {
+          "id": "service-queue-2",
+          "type": "Clock",
+          "x": 75,
+          "y": 2,
+          "width": 22,
+          "height": 9,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "service-queue-3",
+          "type": "Queue Next",
+          "x": 3,
+          "y": 13,
+          "width": 94,
+          "height": 20,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 48,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Service desk",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "service-queue-4",
+          "type": "Queue Waiting",
+          "x": 3,
+          "y": 35,
+          "width": 94,
+          "height": 32,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Service desk",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "service-queue-5",
+          "type": "Room Status",
+          "x": 3,
+          "y": 69,
+          "width": 94,
+          "height": 20,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Service desk",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "service-queue-6",
+          "type": "Text",
+          "x": 3,
+          "y": 91,
+          "width": 94,
+          "height": 7,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Thank you for your patience. Please watch for your ticket number."
+          }
+        }
+      ]
+    },
+    {
+      "id": "government-queue",
+      "name": "Government Office",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#102631"
+      },
+      "accentColor": "#80c6ef",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "government-queue-1",
+          "type": "Text",
+          "x": 3,
+          "y": 3,
+          "width": 68,
+          "height": 12,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Government Office",
+            "subtitle": "Welcome — please check in"
+          }
+        },
+        {
+          "id": "government-queue-2",
+          "type": "Clock",
+          "x": 74,
+          "y": 3,
+          "width": 23,
+          "height": 12,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "government-queue-3",
+          "type": "Queue Next",
+          "x": 3,
+          "y": 18,
+          "width": 59,
+          "height": 25,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 48,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Counter",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "government-queue-4",
+          "type": "Queue Waiting",
+          "x": 3,
+          "y": 46,
+          "width": 59,
+          "height": 41,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Counter",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "government-queue-5",
+          "type": "Room Status",
+          "x": 65,
+          "y": 18,
+          "width": 32,
+          "height": 69,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Counter",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "government-queue-6",
+          "type": "Text",
+          "x": 3,
+          "y": 90,
+          "width": 94,
+          "height": 7,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Thank you for your patience. Please watch for your ticket number."
+          }
+        }
+      ]
+    },
+    {
+      "id": "government-queue-portrait",
+      "name": "Government Office — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#102631"
+      },
+      "accentColor": "#80c6ef",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "government-queue-1",
+          "type": "Text",
+          "x": 3,
+          "y": 2,
+          "width": 70,
+          "height": 9,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Government Office",
+            "subtitle": "Welcome — please check in"
+          }
+        },
+        {
+          "id": "government-queue-2",
+          "type": "Clock",
+          "x": 75,
+          "y": 2,
+          "width": 22,
+          "height": 9,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "government-queue-3",
+          "type": "Queue Next",
+          "x": 3,
+          "y": 13,
+          "width": 94,
+          "height": 20,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 48,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Counter",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "government-queue-4",
+          "type": "Queue Waiting",
+          "x": 3,
+          "y": 35,
+          "width": 94,
+          "height": 32,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Counter",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "government-queue-5",
+          "type": "Room Status",
+          "x": 3,
+          "y": 69,
+          "width": 94,
+          "height": 20,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Counter",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "government-queue-6",
+          "type": "Text",
+          "x": 3,
+          "y": 91,
+          "width": 94,
+          "height": 7,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Thank you for your patience. Please watch for your ticket number."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bank-queue",
+      "name": "Bank & Financial Services",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#102631"
+      },
+      "accentColor": "#80c6ef",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "bank-queue-1",
+          "type": "Text",
+          "x": 3,
+          "y": 3,
+          "width": 68,
+          "height": 12,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Bank & Financial Services",
+            "subtitle": "Welcome — please check in"
+          }
+        },
+        {
+          "id": "bank-queue-2",
+          "type": "Clock",
+          "x": 74,
+          "y": 3,
+          "width": 23,
+          "height": 12,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "bank-queue-3",
+          "type": "Queue Next",
+          "x": 3,
+          "y": 18,
+          "width": 59,
+          "height": 25,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 48,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Teller",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "bank-queue-4",
+          "type": "Queue Waiting",
+          "x": 3,
+          "y": 46,
+          "width": 59,
+          "height": 41,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Teller",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "bank-queue-5",
+          "type": "Room Status",
+          "x": 65,
+          "y": 18,
+          "width": 32,
+          "height": 69,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Teller",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "bank-queue-6",
+          "type": "Text",
+          "x": 3,
+          "y": 90,
+          "width": 94,
+          "height": 7,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Thank you for your patience. Please watch for your ticket number."
+          }
+        }
+      ]
+    },
+    {
+      "id": "bank-queue-portrait",
+      "name": "Bank & Financial Services — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#102631"
+      },
+      "accentColor": "#80c6ef",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "bank-queue-1",
+          "type": "Text",
+          "x": 3,
+          "y": 2,
+          "width": 70,
+          "height": 9,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Bank & Financial Services",
+            "subtitle": "Welcome — please check in"
+          }
+        },
+        {
+          "id": "bank-queue-2",
+          "type": "Clock",
+          "x": 75,
+          "y": 2,
+          "width": 22,
+          "height": 9,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "bank-queue-3",
+          "type": "Queue Next",
+          "x": 3,
+          "y": 13,
+          "width": 94,
+          "height": 20,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 48,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Teller",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "bank-queue-4",
+          "type": "Queue Waiting",
+          "x": 3,
+          "y": 35,
+          "width": 94,
+          "height": 32,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Teller",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "bank-queue-5",
+          "type": "Room Status",
+          "x": 3,
+          "y": 69,
+          "width": 94,
+          "height": 20,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Teller",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "bank-queue-6",
+          "type": "Text",
+          "x": 3,
+          "y": 91,
+          "width": 94,
+          "height": 7,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Thank you for your patience. Please watch for your ticket number."
+          }
+        }
+      ]
+    },
+    {
+      "id": "repair-queue",
+      "name": "Repair Shop",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#102631"
+      },
+      "accentColor": "#80c6ef",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "repair-queue-1",
+          "type": "Text",
+          "x": 3,
+          "y": 3,
+          "width": 68,
+          "height": 12,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Repair Shop",
+            "subtitle": "Welcome — please check in"
+          }
+        },
+        {
+          "id": "repair-queue-2",
+          "type": "Clock",
+          "x": 74,
+          "y": 3,
+          "width": 23,
+          "height": 12,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "repair-queue-3",
+          "type": "Queue Next",
+          "x": 3,
+          "y": 18,
+          "width": 59,
+          "height": 25,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 48,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Service bay",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "repair-queue-4",
+          "type": "Queue Waiting",
+          "x": 3,
+          "y": 46,
+          "width": 59,
+          "height": 41,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Service bay",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "repair-queue-5",
+          "type": "Room Status",
+          "x": 65,
+          "y": 18,
+          "width": 32,
+          "height": 69,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Service bay",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "repair-queue-6",
+          "type": "Text",
+          "x": 3,
+          "y": 90,
+          "width": 94,
+          "height": 7,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Thank you for your patience. Please watch for your ticket number."
+          }
+        }
+      ]
+    },
+    {
+      "id": "repair-queue-portrait",
+      "name": "Repair Shop — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#102631"
+      },
+      "accentColor": "#80c6ef",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "repair-queue-1",
+          "type": "Text",
+          "x": 3,
+          "y": 2,
+          "width": 70,
+          "height": 9,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Repair Shop",
+            "subtitle": "Welcome — please check in"
+          }
+        },
+        {
+          "id": "repair-queue-2",
+          "type": "Clock",
+          "x": 75,
+          "y": 2,
+          "width": 22,
+          "height": 9,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "repair-queue-3",
+          "type": "Queue Next",
+          "x": 3,
+          "y": 13,
+          "width": 94,
+          "height": 20,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 48,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Service bay",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "repair-queue-4",
+          "type": "Queue Waiting",
+          "x": 3,
+          "y": 35,
+          "width": 94,
+          "height": 32,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Service bay",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "repair-queue-5",
+          "type": "Room Status",
+          "x": 3,
+          "y": 69,
+          "width": 94,
+          "height": 20,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Service bay",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "repair-queue-6",
+          "type": "Text",
+          "x": 3,
+          "y": 91,
+          "width": 94,
+          "height": 7,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Thank you for your patience. Please watch for your ticket number."
+          }
+        }
+      ]
+    },
+    {
+      "id": "customer-service",
+      "name": "Customer Service Center",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#102631"
+      },
+      "accentColor": "#80c6ef",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "customer-service-1",
+          "type": "Text",
+          "x": 3,
+          "y": 3,
+          "width": 68,
+          "height": 12,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Customer Service Center",
+            "subtitle": "Welcome — please check in"
+          }
+        },
+        {
+          "id": "customer-service-2",
+          "type": "Clock",
+          "x": 74,
+          "y": 3,
+          "width": 23,
+          "height": 12,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "customer-service-3",
+          "type": "Queue Next",
+          "x": 3,
+          "y": 18,
+          "width": 59,
+          "height": 25,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 48,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Desk",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "customer-service-4",
+          "type": "Queue Waiting",
+          "x": 3,
+          "y": 46,
+          "width": 59,
+          "height": 41,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Desk",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "customer-service-5",
+          "type": "Room Status",
+          "x": 65,
+          "y": 18,
+          "width": 32,
+          "height": 69,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Desk",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "customer-service-6",
+          "type": "Text",
+          "x": 3,
+          "y": 90,
+          "width": 94,
+          "height": 7,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Thank you for your patience. Please watch for your ticket number."
+          }
+        }
+      ]
+    },
+    {
+      "id": "customer-service-portrait",
+      "name": "Customer Service Center — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#102631"
+      },
+      "accentColor": "#80c6ef",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "customer-service-1",
+          "type": "Text",
+          "x": 3,
+          "y": 2,
+          "width": 70,
+          "height": 9,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Customer Service Center",
+            "subtitle": "Welcome — please check in"
+          }
+        },
+        {
+          "id": "customer-service-2",
+          "type": "Clock",
+          "x": 75,
+          "y": 2,
+          "width": 22,
+          "height": 9,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "customer-service-3",
+          "type": "Queue Next",
+          "x": 3,
+          "y": 13,
+          "width": 94,
+          "height": 20,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 48,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Desk",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "customer-service-4",
+          "type": "Queue Waiting",
+          "x": 3,
+          "y": 35,
+          "width": 94,
+          "height": 32,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Desk",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "customer-service-5",
+          "type": "Room Status",
+          "x": 3,
+          "y": 69,
+          "width": 94,
+          "height": 20,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "publicFields": [
+              "ticket",
+              "room",
+              "provider",
+              "status"
+            ],
+            "identityMode": "ticket",
+            "subjectLabel": "Customer",
+            "showEstimatedWait": false,
+            "customFields": [],
+            "demoData": true,
+            "roomLabel": "Desk",
+            "providerLabel": "Staff member"
+          }
+        },
+        {
+          "id": "customer-service-6",
+          "type": "Text",
+          "x": 3,
+          "y": 91,
+          "width": 94,
+          "height": 7,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#80c6ef",
+            "backgroundColor": "#193744",
+            "opacity": 1,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Thank you for your patience. Please watch for your ticket number."
+          }
+        }
+      ]
     }
   ]
 }
