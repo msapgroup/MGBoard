@@ -1,6 +1,7 @@
 """Local development server for MGBoard. Not yet a production network service."""
 import json, sqlite3, os, uuid
 from pathlib import Path
+from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 ROOT=Path(__file__).resolve().parent.parent
 DB=Path(os.environ.get("MGBOARD_DB",str(ROOT/"data"/"mgboard.sqlite3")))
@@ -8,6 +9,7 @@ def connect():
     DB.parent.mkdir(parents=True,exist_ok=True)
     c=sqlite3.connect(DB)
     c.execute("CREATE TABLE IF NOT EXISTS state (key TEXT PRIMARY KEY, value TEXT NOT NULL)")
+    c.execute("CREATE TABLE IF NOT EXISTS versions (id INTEGER PRIMARY KEY AUTOINCREMENT, revision TEXT UNIQUE NOT NULL, created TEXT NOT NULL, scenes TEXT NOT NULL, restored_from TEXT)")
     return c
 def read(key,default):
     with connect() as c:
@@ -30,14 +32,39 @@ def validate(scenes):
         if type(s.get("enabled")) is not bool: raise ValueError("Invalid rotation setting")
         if s.get("template") not in {t["id"] for t in templates()}: raise ValueError("Choose a valid template")
     return scenes
+def activate(c, scenes, restored_from=None):
+    scenes=validate(scenes)
+    revision=str(uuid.uuid4())
+    live={"revision":revision,"scenes":[s for s in scenes if s["enabled"]]}
+    c.execute("INSERT INTO versions(revision,created,scenes,restored_from) VALUES (?,?,?,?)",
+              (revision,datetime.now(timezone.utc).isoformat(),json.dumps(scenes),restored_from))
+    c.execute("INSERT INTO state VALUES ('live',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value",(json.dumps(live),))
+    return live
+
 def publish():
     with connect() as c:
         c.execute("BEGIN IMMEDIATE")
         row=c.execute("SELECT value FROM state WHERE key='draft'").fetchone()
-        scenes=validate(json.loads(row[0]) if row else [])
-        live={"revision":str(uuid.uuid4()),"scenes":[s for s in scenes if s["enabled"]]}
-        c.execute("INSERT INTO state VALUES ('live',?) ON CONFLICT(key) DO UPDATE SET value=excluded.value",(json.dumps(live),))
-    return live
+        return activate(c,json.loads(row[0]) if row else [])
+
+def history():
+    with connect() as c:
+        rows=c.execute("SELECT revision,created,scenes,restored_from FROM versions ORDER BY id DESC").fetchall()
+        return [{"revision":r,"created":d,"scenes":json.loads(s),"restored_from":p} for r,d,s,p in rows]
+
+def restore(revision, expected_revision):
+    if not isinstance(revision,str) or not isinstance(expected_revision,str):
+        raise ValueError("Choose a saved version")
+    with connect() as c:
+        c.execute("BEGIN IMMEDIATE")
+        current=c.execute("SELECT value FROM state WHERE key='live'").fetchone()
+        if not current or json.loads(current[0])["revision"]!=expected_revision:
+            raise ValueError("The live version changed. Refresh and try again.")
+        row=c.execute("SELECT scenes FROM versions WHERE revision=?",(revision,)).fetchone()
+        if not row: raise ValueError("Saved version not found")
+        # Keep the independent editing draft untouched. Restore is itself a new revision.
+        return activate(c,json.loads(row[0]),revision)
+
 class Handler(BaseHTTPRequestHandler):
     def reply(self,body,status=200,kind="application/json"):
         if kind=="application/json": body=json.dumps(body).encode()
@@ -49,6 +76,7 @@ class Handler(BaseHTTPRequestHandler):
             self.reply(p.read_bytes(),kind={"html":"text/html; charset=utf-8","js":"text/javascript; charset=utf-8","css":"text/css; charset=utf-8"}[p.suffix[1:]])
         elif self.path=="/api/templates": self.reply(templates())
         elif self.path=="/api/draft": self.reply(read("draft",[]))
+        elif self.path=="/api/history": self.reply(history())
         elif self.path=="/api/live": self.reply(read("live",{"revision":"initial","scenes":[]}))
         else: self.reply({"error":"Not found"},404)
     def do_POST(self):
@@ -62,6 +90,9 @@ class Handler(BaseHTTPRequestHandler):
             data=json.loads(self.rfile.read(n))
             if self.path=="/api/draft": save("draft",validate(data));self.reply({"saved":True})
             elif self.path=="/api/publish": self.reply(publish())
+            elif self.path=="/api/restore":
+                if not isinstance(data,dict): raise ValueError("Choose a saved version")
+                self.reply(restore(data.get("revision"),data.get("expected_revision")))
             else: self.reply({"error":"Not found"},404)
         except (ValueError,TypeError,KeyError) as e: self.reply({"error":str(e)},400)
 if __name__=="__main__":

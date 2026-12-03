@@ -33,4 +33,33 @@ class SceneTests(unittest.TestCase):
         with self.assertRaises(ValueError): server.validate([self.scene])
     def test_duplicate_ids(self):
         with self.assertRaises(ValueError): server.validate([self.scene,self.scene])
+    def test_restore_keeps_history_and_draft(self):
+        server.save("draft",[self.scene])
+        original=server.publish()
+        self.scene["name"]="New version"
+        server.save("draft",[self.scene])
+        newer=server.publish()
+        restored=server.restore(original["revision"],newer["revision"])
+        self.assertEqual(restored["scenes"][0]["name"],"Corporate Lobby")
+        self.assertEqual(server.read("draft",[])[0]["name"],"New version")
+        self.assertEqual(len(server.history()),3)
+        self.assertEqual(server.history()[0]["restored_from"],original["revision"])
+        self.assertNotEqual(restored["revision"],original["revision"])
+    def test_restore_rejects_stale_or_missing_version(self):
+        server.save("draft",[self.scene])
+        live=server.publish()
+        with self.assertRaises(ValueError): server.restore(live["revision"],"stale")
+        with self.assertRaises(ValueError): server.restore("missing",live["revision"])
+        self.assertEqual(server.read("live",None),live)
+        self.assertEqual(len(server.history()),1)
+    def test_history_keeps_excluded_scenes(self):
+        self.scene["enabled"]=False
+        server.save("draft",[self.scene])
+        old=server.publish()
+        self.scene["enabled"]=True
+        server.save("draft",[self.scene])
+        new=server.publish()
+        restored=server.restore(old["revision"],new["revision"])
+        self.assertEqual(restored["scenes"],[])
+        self.assertFalse(server.history()[0]["scenes"][0]["enabled"])
 if __name__=="__main__": unittest.main()
