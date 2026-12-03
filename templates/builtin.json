@@ -1,0 +1,2594 @@
+{
+  "schemaVersion": 1,
+  "coordinateUnit": "percent",
+  "templates": [
+    {
+      "id": "family-calendar",
+      "name": "Family Calendar",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#142a3b"
+      },
+      "accentColor": "#79d9df",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "family-calendar-1",
+          "type": "Clock",
+          "x": 3,
+          "y": 3,
+          "width": 47,
+          "height": 18,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#79d9df",
+            "backgroundColor": "#142a3b",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "family-calendar-2",
+          "type": "Weather",
+          "x": 53,
+          "y": 3,
+          "width": 44,
+          "height": 18,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#79d9df",
+            "backgroundColor": "#142a3b",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "family-calendar-3",
+          "type": "Calendar",
+          "x": 3,
+          "y": 24,
+          "width": 61,
+          "height": 73,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#79d9df",
+            "backgroundColor": "#142a3b",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "view": "month",
+            "weekStartsOn": 0,
+            "showEventColors": true
+          }
+        },
+        {
+          "id": "family-calendar-4",
+          "type": "Agenda",
+          "x": 67,
+          "y": 24,
+          "width": 30,
+          "height": 43,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#79d9df",
+            "backgroundColor": "#142a3b",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "family-calendar-5",
+          "type": "To-do list",
+          "x": 67,
+          "y": 70,
+          "width": 30,
+          "height": 27,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#79d9df",
+            "backgroundColor": "#142a3b",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "family-calendar-portrait",
+      "name": "Family Calendar — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#142a3b"
+      },
+      "accentColor": "#79d9df",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "family-calendar-1",
+          "type": "Clock",
+          "x": 4,
+          "y": 3,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#79d9df",
+            "backgroundColor": "#142a3b",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "family-calendar-2",
+          "type": "Weather",
+          "x": 4,
+          "y": 22.2,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#79d9df",
+            "backgroundColor": "#142a3b",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "family-calendar-3",
+          "type": "Calendar",
+          "x": 4,
+          "y": 41.4,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#79d9df",
+            "backgroundColor": "#142a3b",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "view": "month",
+            "weekStartsOn": 0,
+            "showEventColors": true
+          }
+        },
+        {
+          "id": "family-calendar-4",
+          "type": "Agenda",
+          "x": 4,
+          "y": 60.599999999999994,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#79d9df",
+            "backgroundColor": "#142a3b",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "family-calendar-5",
+          "type": "To-do list",
+          "x": 4,
+          "y": 79.8,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#79d9df",
+            "backgroundColor": "#142a3b",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "multimedia",
+      "name": "Multimedia Dashboard",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#142a36"
+      },
+      "accentColor": "#76d5df",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "multimedia-1",
+          "type": "Clock",
+          "x": 2,
+          "y": 3,
+          "width": 48,
+          "height": 17,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#76d5df",
+            "backgroundColor": "#142a36",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "multimedia-2",
+          "type": "Weather",
+          "x": 53,
+          "y": 3,
+          "width": 45,
+          "height": 17,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#76d5df",
+            "backgroundColor": "#142a36",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "multimedia-3",
+          "type": "Video",
+          "x": 2,
+          "y": 23,
+          "width": 48,
+          "height": 44,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#76d5df",
+            "backgroundColor": "#142a36",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "fit": "cover",
+            "durationSeconds": 120,
+            "advance": "timed",
+            "startOffsetSeconds": 0,
+            "startDelaySeconds": 0,
+            "loop": true,
+            "volume": 0,
+            "onFailure": "skip"
+          }
+        },
+        {
+          "id": "multimedia-4",
+          "type": "Calendar",
+          "x": 53,
+          "y": 23,
+          "width": 45,
+          "height": 74,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#76d5df",
+            "backgroundColor": "#142a36",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "view": "month",
+            "weekStartsOn": 0,
+            "showEventColors": true
+          }
+        },
+        {
+          "id": "multimedia-5",
+          "type": "Photos",
+          "x": 2,
+          "y": 70,
+          "width": 48,
+          "height": 27,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#76d5df",
+            "backgroundColor": "#142a36",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "intervalSeconds": 10,
+            "shuffle": true,
+            "transition": "fade",
+            "fit": "cover",
+            "loop": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "multimedia-portrait",
+      "name": "Multimedia Dashboard — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#142a36"
+      },
+      "accentColor": "#76d5df",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "multimedia-1",
+          "type": "Clock",
+          "x": 4,
+          "y": 3,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#76d5df",
+            "backgroundColor": "#142a36",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "multimedia-2",
+          "type": "Weather",
+          "x": 4,
+          "y": 22.2,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#76d5df",
+            "backgroundColor": "#142a36",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "multimedia-3",
+          "type": "Video",
+          "x": 4,
+          "y": 41.4,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#76d5df",
+            "backgroundColor": "#142a36",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "fit": "cover",
+            "durationSeconds": 120,
+            "advance": "timed",
+            "startOffsetSeconds": 0,
+            "startDelaySeconds": 0,
+            "loop": true,
+            "volume": 0,
+            "onFailure": "skip"
+          }
+        },
+        {
+          "id": "multimedia-4",
+          "type": "Calendar",
+          "x": 4,
+          "y": 60.599999999999994,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#76d5df",
+            "backgroundColor": "#142a36",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "view": "month",
+            "weekStartsOn": 0,
+            "showEventColors": true
+          }
+        },
+        {
+          "id": "multimedia-5",
+          "type": "Photos",
+          "x": 4,
+          "y": 79.8,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#76d5df",
+            "backgroundColor": "#142a36",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "intervalSeconds": 10,
+            "shuffle": true,
+            "transition": "fade",
+            "fit": "cover",
+            "loop": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenic",
+      "name": "Scenic Display",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#10232f"
+      },
+      "accentColor": "#ffffff",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "scenic-1",
+          "type": "Photos",
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#10232f",
+            "opacity": 0,
+            "borderWidth": 0,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "intervalSeconds": 10,
+            "shuffle": true,
+            "transition": "fade",
+            "fit": "cover",
+            "loop": true
+          }
+        },
+        {
+          "id": "scenic-2",
+          "type": "Clock",
+          "x": 4,
+          "y": 4,
+          "width": 50,
+          "height": 23,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#10232f",
+            "opacity": 0,
+            "borderWidth": 0,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "scenic-3",
+          "type": "Weather",
+          "x": 70,
+          "y": 76,
+          "width": 26,
+          "height": 20,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#10232f",
+            "opacity": 0,
+            "borderWidth": 0,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "scenic-portrait",
+      "name": "Scenic Display — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#10232f"
+      },
+      "accentColor": "#ffffff",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "scenic-1",
+          "type": "Photos",
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#10232f",
+            "opacity": 0,
+            "borderWidth": 0,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "intervalSeconds": 10,
+            "shuffle": true,
+            "transition": "fade",
+            "fit": "cover",
+            "loop": true
+          }
+        },
+        {
+          "id": "scenic-2",
+          "type": "Clock",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#10232f",
+            "opacity": 0,
+            "borderWidth": 0,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "scenic-3",
+          "type": "Weather",
+          "x": 5,
+          "y": 81,
+          "width": 90,
+          "height": 15,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#10232f",
+            "opacity": 0,
+            "borderWidth": 0,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business Dashboard",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#17283d"
+      },
+      "accentColor": "#9bc9ef",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "business-1",
+          "type": "Text",
+          "x": 3,
+          "y": 3,
+          "width": 65,
+          "height": 16,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 42,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#9bc9ef",
+            "backgroundColor": "#17283d",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Welcome",
+            "subtitle": "Today’s announcements"
+          }
+        },
+        {
+          "id": "business-2",
+          "type": "Clock",
+          "x": 71,
+          "y": 3,
+          "width": 26,
+          "height": 16,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#9bc9ef",
+            "backgroundColor": "#17283d",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "business-3",
+          "type": "Calendar",
+          "x": 3,
+          "y": 22,
+          "width": 48,
+          "height": 61,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#9bc9ef",
+            "backgroundColor": "#17283d",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "view": "month",
+            "weekStartsOn": 0,
+            "showEventColors": true
+          }
+        },
+        {
+          "id": "business-4",
+          "type": "Video",
+          "x": 54,
+          "y": 22,
+          "width": 43,
+          "height": 61,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#9bc9ef",
+            "backgroundColor": "#17283d",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "fit": "cover",
+            "durationSeconds": 120,
+            "advance": "timed",
+            "startOffsetSeconds": 0,
+            "startDelaySeconds": 0,
+            "loop": true,
+            "volume": 0,
+            "onFailure": "skip"
+          }
+        },
+        {
+          "id": "business-5",
+          "type": "News",
+          "x": 3,
+          "y": 86,
+          "width": 94,
+          "height": 11,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#9bc9ef",
+            "backgroundColor": "#17283d",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "business-portrait",
+      "name": "Business Dashboard — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#17283d"
+      },
+      "accentColor": "#9bc9ef",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "business-1",
+          "type": "Text",
+          "x": 4,
+          "y": 3,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 42,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#9bc9ef",
+            "backgroundColor": "#17283d",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "text": "Welcome",
+            "subtitle": "Today’s announcements"
+          }
+        },
+        {
+          "id": "business-2",
+          "type": "Clock",
+          "x": 4,
+          "y": 22.2,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#9bc9ef",
+            "backgroundColor": "#17283d",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "business-3",
+          "type": "Calendar",
+          "x": 4,
+          "y": 41.4,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#9bc9ef",
+            "backgroundColor": "#17283d",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "view": "month",
+            "weekStartsOn": 0,
+            "showEventColors": true
+          }
+        },
+        {
+          "id": "business-4",
+          "type": "Video",
+          "x": 4,
+          "y": 60.599999999999994,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#9bc9ef",
+            "backgroundColor": "#17283d",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "fit": "cover",
+            "durationSeconds": 120,
+            "advance": "timed",
+            "startOffsetSeconds": 0,
+            "startDelaySeconds": 0,
+            "loop": true,
+            "volume": 0,
+            "onFailure": "skip"
+          }
+        },
+        {
+          "id": "business-5",
+          "type": "News",
+          "x": 4,
+          "y": 79.8,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#9bc9ef",
+            "backgroundColor": "#17283d",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "smart-home",
+      "name": "Smart Home",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#15242c"
+      },
+      "accentColor": "#8bdcc0",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "smart-home-1",
+          "type": "Clock",
+          "x": 3,
+          "y": 3,
+          "width": 47,
+          "height": 17,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#8bdcc0",
+            "backgroundColor": "#15242c",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "smart-home-2",
+          "type": "Weather",
+          "x": 53,
+          "y": 3,
+          "width": 44,
+          "height": 17,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8bdcc0",
+            "backgroundColor": "#15242c",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "smart-home-3",
+          "type": "Camera",
+          "x": 3,
+          "y": 23,
+          "width": 46,
+          "height": 43,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8bdcc0",
+            "backgroundColor": "#15242c",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "smart-home-4",
+          "type": "Camera",
+          "x": 52,
+          "y": 23,
+          "width": 45,
+          "height": 43,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8bdcc0",
+            "backgroundColor": "#15242c",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "smart-home-5",
+          "type": "Smart home",
+          "x": 3,
+          "y": 69,
+          "width": 94,
+          "height": 28,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8bdcc0",
+            "backgroundColor": "#15242c",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "smart-home-portrait",
+      "name": "Smart Home — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#15242c"
+      },
+      "accentColor": "#8bdcc0",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "smart-home-1",
+          "type": "Clock",
+          "x": 4,
+          "y": 3,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#8bdcc0",
+            "backgroundColor": "#15242c",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "smart-home-2",
+          "type": "Weather",
+          "x": 4,
+          "y": 22.2,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8bdcc0",
+            "backgroundColor": "#15242c",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "smart-home-3",
+          "type": "Camera",
+          "x": 4,
+          "y": 41.4,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8bdcc0",
+            "backgroundColor": "#15242c",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "smart-home-4",
+          "type": "Camera",
+          "x": 4,
+          "y": 60.599999999999994,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8bdcc0",
+            "backgroundColor": "#15242c",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "smart-home-5",
+          "type": "Smart home",
+          "x": 4,
+          "y": 79.8,
+          "width": 92,
+          "height": 17.2,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8bdcc0",
+            "backgroundColor": "#15242c",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Music & Audio",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#152731"
+      },
+      "accentColor": "#75d9df",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "music-1",
+          "type": "Now Playing",
+          "x": 3,
+          "y": 3,
+          "width": 62,
+          "height": 94,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#75d9df",
+            "backgroundColor": "#152731",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": "local",
+            "showArtwork": true,
+            "showProgress": true,
+            "showControls": false
+          }
+        },
+        {
+          "id": "music-2",
+          "type": "Clock",
+          "x": 68,
+          "y": 3,
+          "width": 29,
+          "height": 43,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#75d9df",
+            "backgroundColor": "#152731",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "music-3",
+          "type": "Weather",
+          "x": 68,
+          "y": 49,
+          "width": 29,
+          "height": 48,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#75d9df",
+            "backgroundColor": "#152731",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "music-portrait",
+      "name": "Music & Audio — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#152731"
+      },
+      "accentColor": "#75d9df",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "music-1",
+          "type": "Now Playing",
+          "x": 4,
+          "y": 3,
+          "width": 92,
+          "height": 30,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#75d9df",
+            "backgroundColor": "#152731",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": "local",
+            "showArtwork": true,
+            "showProgress": true,
+            "showControls": false
+          }
+        },
+        {
+          "id": "music-2",
+          "type": "Clock",
+          "x": 4,
+          "y": 35,
+          "width": 92,
+          "height": 30,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#75d9df",
+            "backgroundColor": "#152731",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "music-3",
+          "type": "Weather",
+          "x": 4,
+          "y": 67,
+          "width": 92,
+          "height": 30,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#75d9df",
+            "backgroundColor": "#152731",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "name": "Weather Station",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#122a40"
+      },
+      "accentColor": "#8ed9f4",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "weather-1",
+          "type": "Clock",
+          "x": 3,
+          "y": 3,
+          "width": 32,
+          "height": 17,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#8ed9f4",
+            "backgroundColor": "#122a40",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "weather-2",
+          "type": "Weather",
+          "x": 38,
+          "y": 3,
+          "width": 59,
+          "height": 27,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8ed9f4",
+            "backgroundColor": "#122a40",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "weather-3",
+          "type": "Hourly forecast",
+          "x": 3,
+          "y": 23,
+          "width": 32,
+          "height": 39,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8ed9f4",
+            "backgroundColor": "#122a40",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "weather-4",
+          "type": "Weekly forecast",
+          "x": 38,
+          "y": 33,
+          "width": 59,
+          "height": 29,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8ed9f4",
+            "backgroundColor": "#122a40",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "weather-5",
+          "type": "Radar",
+          "x": 3,
+          "y": 65,
+          "width": 62,
+          "height": 32,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8ed9f4",
+            "backgroundColor": "#122a40",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "weather-6",
+          "type": "Weather alerts",
+          "x": 68,
+          "y": 65,
+          "width": 29,
+          "height": 32,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8ed9f4",
+            "backgroundColor": "#122a40",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "weather-portrait",
+      "name": "Weather Station — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#122a40"
+      },
+      "accentColor": "#8ed9f4",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "weather-1",
+          "type": "Clock",
+          "x": 4,
+          "y": 3,
+          "width": 92,
+          "height": 14,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#8ed9f4",
+            "backgroundColor": "#122a40",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "weather-2",
+          "type": "Weather",
+          "x": 4,
+          "y": 19,
+          "width": 92,
+          "height": 14,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8ed9f4",
+            "backgroundColor": "#122a40",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "weather-3",
+          "type": "Hourly forecast",
+          "x": 4,
+          "y": 35,
+          "width": 92,
+          "height": 14,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8ed9f4",
+            "backgroundColor": "#122a40",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "weather-4",
+          "type": "Weekly forecast",
+          "x": 4,
+          "y": 51,
+          "width": 92,
+          "height": 14,
+          "zIndex": 3,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8ed9f4",
+            "backgroundColor": "#122a40",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "weather-5",
+          "type": "Radar",
+          "x": 4,
+          "y": 67,
+          "width": 92,
+          "height": 14,
+          "zIndex": 4,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8ed9f4",
+            "backgroundColor": "#122a40",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "weather-6",
+          "type": "Weather alerts",
+          "x": 4,
+          "y": 83,
+          "width": 92,
+          "height": 14,
+          "zIndex": 5,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#8ed9f4",
+            "backgroundColor": "#122a40",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "mirror",
+      "name": "Smart Mirror",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#000000"
+      },
+      "accentColor": "#ffffff",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "mirror-1",
+          "type": "Clock",
+          "x": 4,
+          "y": 4,
+          "width": 45,
+          "height": 24,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#000000",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "mirror-2",
+          "type": "Weather",
+          "x": 65,
+          "y": 4,
+          "width": 31,
+          "height": 24,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#000000",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "mirror-3",
+          "type": "Agenda",
+          "x": 4,
+          "y": 70,
+          "width": 55,
+          "height": 26,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#000000",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "mirror-portrait",
+      "name": "Smart Mirror — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#000000"
+      },
+      "accentColor": "#ffffff",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "mirror-1",
+          "type": "Clock",
+          "x": 4,
+          "y": 3,
+          "width": 92,
+          "height": 30,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#000000",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        },
+        {
+          "id": "mirror-2",
+          "type": "Weather",
+          "x": 4,
+          "y": 35,
+          "width": 92,
+          "height": 30,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#000000",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        },
+        {
+          "id": "mirror-3",
+          "type": "Agenda",
+          "x": 4,
+          "y": 67,
+          "width": 92,
+          "height": 30,
+          "zIndex": 2,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#000000",
+            "opacity": 0.78,
+            "borderWidth": 1,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "center",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "refreshSeconds": 300
+          }
+        }
+      ]
+    },
+    {
+      "id": "photo-gallery",
+      "name": "Photo Gallery",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#080d13"
+      },
+      "accentColor": "#ffffff",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "photo-gallery-1",
+          "type": "Photos",
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#080d13",
+            "opacity": 0,
+            "borderWidth": 0,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "intervalSeconds": 10,
+            "shuffle": true,
+            "transition": "fade",
+            "fit": "cover",
+            "loop": true
+          }
+        },
+        {
+          "id": "photo-gallery-2",
+          "type": "Clock",
+          "x": 4,
+          "y": 80,
+          "width": 45,
+          "height": 16,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#080d13",
+            "opacity": 0,
+            "borderWidth": 0,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        }
+      ]
+    },
+    {
+      "id": "photo-gallery-portrait",
+      "name": "Photo Gallery — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#080d13"
+      },
+      "accentColor": "#ffffff",
+      "durationSeconds": 300,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "photo-gallery-1",
+          "type": "Photos",
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#080d13",
+            "opacity": 0,
+            "borderWidth": 0,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "intervalSeconds": 10,
+            "shuffle": true,
+            "transition": "fade",
+            "fit": "cover",
+            "loop": true
+          }
+        },
+        {
+          "id": "photo-gallery-2",
+          "type": "Clock",
+          "x": 5,
+          "y": 5,
+          "width": 90,
+          "height": 15,
+          "zIndex": 1,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 64,
+            "fontWeight": 300,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#080d13",
+            "opacity": 0,
+            "borderWidth": 0,
+            "borderColor": "#ffffff26",
+            "borderRadius": 16,
+            "padding": 20,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "format": "12h",
+            "showDate": true,
+            "timeZone": "system"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinema",
+      "name": "Cinema Display",
+      "orientation": "landscape",
+      "resolution": {
+        "width": 1920,
+        "height": 1080
+      },
+      "background": {
+        "color": "#000000"
+      },
+      "accentColor": "#ffffff",
+      "durationSeconds": 120,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "cinema-1",
+          "type": "Video",
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#000000",
+            "opacity": 0,
+            "borderWidth": 0,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "fit": "contain",
+            "durationSeconds": 120,
+            "advance": "timed",
+            "startOffsetSeconds": 0,
+            "startDelaySeconds": 0,
+            "loop": true,
+            "volume": 0,
+            "onFailure": "skip"
+          }
+        }
+      ]
+    },
+    {
+      "id": "cinema-portrait",
+      "name": "Cinema Display — Portrait",
+      "orientation": "portrait",
+      "resolution": {
+        "width": 1080,
+        "height": 1920
+      },
+      "background": {
+        "color": "#000000"
+      },
+      "accentColor": "#ffffff",
+      "durationSeconds": 120,
+      "transition": "fade",
+      "editable": true,
+      "blocks": [
+        {
+          "id": "cinema-1",
+          "type": "Video",
+          "x": 0,
+          "y": 0,
+          "width": 100,
+          "height": 100,
+          "zIndex": 0,
+          "style": {
+            "fontFamily": "Inter, Arial, sans-serif",
+            "fontSize": 24,
+            "fontWeight": 500,
+            "color": "#ffffff",
+            "accentColor": "#ffffff",
+            "backgroundColor": "#000000",
+            "opacity": 0,
+            "borderWidth": 0,
+            "borderColor": "#ffffff26",
+            "borderRadius": 0,
+            "padding": 0,
+            "alignment": "left",
+            "shadow": false
+          },
+          "settings": {
+            "source": null,
+            "fit": "contain",
+            "durationSeconds": 120,
+            "advance": "timed",
+            "startOffsetSeconds": 0,
+            "startDelaySeconds": 0,
+            "loop": true,
+            "volume": 0,
+            "onFailure": "skip"
+          }
+        }
+      ]
+    }
+  ]
+}
